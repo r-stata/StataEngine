@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1618 1000" width="1618" height="1000" role="img" aria-label="StataEngine 项目海报：在 R Markdown 里直接跑 Stata">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f9ff"/>
+      <stop offset="0.55" stop-color="#eef3ff"/>
+      <stop offset="1" stop-color="#e5ebff"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f6bd8"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f8faff"/>
+    </linearGradient>
+    <linearGradient id="plotline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4f6bd8"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#b9c6ea" flood-opacity="0.55"/>
+    </filter>
+    <filter id="softshadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#c7d2f0" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <!-- 背景与装饰 -->
+  <rect width="1618" height="1000" fill="url(#bg)"/>
+  <circle cx="1520" cy="60" r="300" fill="#dfe7ff" opacity="0.45"/>
+  <circle cx="60" cy="960" r="240" fill="#e8ddff" opacity="0.35"/>
+  <circle cx="1480" cy="950" r="120" fill="#dbe6ff" opacity="0.4"/>
+  <rect x="0" y="0" width="14" height="1000" fill="url(#accent)"/>
+
+  <!-- 左侧：标题区 -->
+  <g font-family="PingFang SC, Microsoft YaHei, Helvetica, Arial, sans-serif">
+    <rect x="80" y="96" width="238" height="44" rx="22" fill="#ffffff" stroke="#d7dff5" filter="url(#softshadow)"/>
+    <circle cx="106" cy="118" r="6" fill="#8b5cf6"/>
+    <text x="124" y="125" font-size="19" fill="#5b6478" letter-spacing="1.5">R PACKAGE  ·  v0.1.0</text>
+
+    <text x="78" y="242" font-size="92" font-weight="700" fill="#2b3245" font-family="Helvetica, Arial, sans-serif">StataEngine</text>
+    <text x="80" y="308" font-size="38" font-weight="600" fill="#4f6bd8">在 R Markdown 里直接跑 Stata</text>
+    <text x="80" y="362" font-size="24" fill="#5b6478">写一个 <tspan font-family="ui-monospace, Menlo, Consolas, monospace" fill="#8b5cf6">{stata}</tspan> 代码块，结果就贴在对应命令下面</text>
+    <text x="80" y="398" font-size="20" fill="#8a93a8" font-style="italic">A Stata language engine for knitr / R Markdown.</text>
+  </g>
+
+  <!-- 左侧：五条核心特性 -->
+  <g font-family="PingFang SC, Microsoft YaHei, Helvetica, Arial, sans-serif">
+    <g transform="translate(80,440)">
+      <circle cx="22" cy="22" r="22" fill="url(#accent)"/>
+      <text x="22" y="29" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff" font-family="Helvetica, Arial, sans-serif">1</text>
+      <text x="62" y="29" font-size="24" fill="#2b3245">批量执行 · 自动查找本机 Stata</text>
+    </g>
+    <g transform="translate(80,520)">
+      <circle cx="22" cy="22" r="22" fill="url(#accent)"/>
+      <text x="22" y="29" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff" font-family="Helvetica, Arial, sans-serif">2</text>
+      <text x="62" y="29" font-size="24" fill="#2b3245">结果紧跟命令 · 统一 <tspan font-family="ui-monospace, Menlo, Consolas, monospace" fill="#8b5cf6">*&gt;</tspan> 前缀</text>
+    </g>
+    <g transform="translate(80,600)">
+      <circle cx="22" cy="22" r="22" fill="url(#accent)"/>
+      <text x="22" y="29" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff" font-family="Helvetica, Arial, sans-serif">3</text>
+      <text x="62" y="29" font-size="24" fill="#2b3245">提示自动过滤 · 保留表格与回归结果</text>
+    </g>
+    <g transform="translate(80,680)">
+      <circle cx="22" cy="22" r="22" fill="url(#accent)"/>
+      <text x="22" y="29" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff" font-family="Helvetica, Arial, sans-serif">4</text>
+      <text x="62" y="29" font-size="24" fill="#2b3245">图片自动导出并插到命令下方</text>
+    </g>
+    <g transform="translate(80,760)">
+      <circle cx="22" cy="22" r="22" fill="url(#accent)"/>
+      <text x="22" y="29" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff" font-family="Helvetica, Arial, sans-serif">5</text>
+      <text x="62" y="29" font-size="24" fill="#2b3245">Stata 语法高亮 · pandoc 自动降级</text>
+    </g>
+  </g>
+
+  <!-- 右侧：源码 → 渲染结果 演示窗口 -->
+  <g>
+    <rect x="830" y="140" width="710" height="690" rx="18" fill="url(#card)" stroke="#d7dff5" filter="url(#shadow)"/>
+    <rect x="830" y="140" width="710" height="46" rx="18" fill="#e8edfb"/>
+    <rect x="830" y="168" width="710" height="18" fill="#e8edfb"/>
+    <circle cx="858" cy="163" r="6" fill="#ff5f57"/>
+    <circle cx="878" cy="163" r="6" fill="#febc2e"/>
+    <circle cx="898" cy="163" r="6" fill="#28c840"/>
+    <text x="922" y="169" font-size="16" fill="#5b6478" font-family="ui-monospace, Menlo, Consolas, monospace">report.Rmd</text>
+  </g>
+
+  <g font-family="PingFang SC, Microsoft YaHei, Helvetica, Arial, sans-serif">
+    <text x="866" y="222" font-size="17" fill="#8a93a8">① R Markdown 源码</text>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18">
+    <text x="866" y="256" fill="#8a93a8">```{stata}</text>
+    <text x="866" y="284" fill="#2b3245">sysuse auto, clear</text>
+    <text x="866" y="312" fill="#2b3245">summarize price mpg</text>
+    <text x="866" y="340" fill="#2b3245">twoway scatter price mpg</text>
+    <text x="866" y="368" fill="#8a93a8">```</text>
+  </g>
+
+  <!-- 向下箭头 -->
+  <g stroke="#7c8bb5" stroke-width="3" fill="none">
+    <path d="M1185 392 v34"/>
+  </g>
+  <path d="m1177 421 8 11 8 -11 z" fill="#7c8bb5"/>
+
+  <g font-family="PingFang SC, Microsoft YaHei, Helvetica, Arial, sans-serif">
+    <text x="866" y="474" font-size="17" fill="#8a93a8">② 渲染后的文档</text>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17">
+    <text x="866" y="508" fill="#7c8bb5">summarize price mpg</text>
+    <text x="866" y="536" fill="#2b3245">*&gt;    Variable |  Obs   Mean ...</text>
+    <text x="866" y="578" fill="#7c8bb5">twoway scatter price mpg</text>
+  </g>
+
+  <!-- 迷你散点图 -->
+  <g transform="translate(860,596)">
+    <rect width="650" height="176" rx="10" fill="#ffffff" stroke="#d7dff5" filter="url(#softshadow)"/>
+    <g transform="translate(30,22)">
+      <path d="M0 118 H560 M0 118 V8" stroke="#e3e9f8" stroke-width="2" fill="none"/>
+      <g fill="#4f6bd8" opacity="0.75">
+        <circle cx="42" cy="98" r="4"/><circle cx="88" cy="74" r="4"/><circle cx="126" cy="88" r="4"/>
+        <circle cx="170" cy="52" r="4"/><circle cx="214" cy="66" r="4"/><circle cx="252" cy="40" r="4"/>
+        <circle cx="296" cy="58" r="4"/><circle cx="338" cy="30" r="4"/><circle cx="382" cy="44" r="4"/>
+        <circle cx="424" cy="22" r="4"/><circle cx="468" cy="34" r="4"/><circle cx="512" cy="16" r="4"/>
+      </g>
+      <path d="M30 105 L120 82 L210 62 L300 46 L390 30 L480 18" stroke="url(#plotline)" stroke-width="3" fill="none"/>
+      <text x="8" y="140" font-size="15" fill="#8a93a8" font-family="ui-monospace, Menlo, Consolas, monospace">figure/stata-demo-1.png</text>
+    </g>
+  </g>
+  <text x="866" y="802" font-size="15" fill="#8a93a8" font-family="PingFang SC, Microsoft YaHei, sans-serif">图：自动保存并插入文档</text>
+
+  <!-- 底部作者信息 -->
+  <g font-family="PingFang SC, Microsoft YaHei, Helvetica, Arial, sans-serif">
+    <path d="M80 872 H1538" stroke="#d7dff5" stroke-width="2"/>
+    <text x="80" y="918" font-size="22" fill="#5b6478">开发：微信公众号 <tspan font-weight="700" fill="#2b3245">RStata</tspan></text>
+    <text x="1538" y="918" font-size="20" fill="#8a93a8" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace">rstata_inc@163.com   ·   MIT License</text>
+  </g>
+</svg>
