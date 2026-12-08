@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="StataEngine: Stata code chunks in R Markdown">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f5f7ff"/>
+      <stop offset="1" stop-color="#eef3ff"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f8faff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="220" rx="18" fill="url(#bg)"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <!-- editor window -->
+    <rect x="36" y="28" width="470" height="164" rx="12" fill="url(#card)" stroke="#d7dff5"/>
+    <rect x="36" y="28" width="470" height="34" rx="12" fill="#e8edfb"/>
+    <rect x="36" y="50" width="470" height="12" fill="#e8edfb"/>
+    <circle cx="58" cy="45" r="5" fill="#ff5f57"/>
+    <circle cx="76" cy="45" r="5" fill="#febc2e"/>
+    <circle cx="94" cy="45" r="5" fill="#28c840"/>
+    <text x="120" y="50" font-size="13" fill="#5b6478">report.Rmd</text>
+    <text x="56" y="86" font-size="14" fill="#8a93a8">```{stata}</text>
+    <text x="56" y="110" font-size="14" fill="#2b3245">sysuse auto, clear</text>
+    <text x="56" y="132" font-size="14" fill="#2b3245">summarize price mpg</text>
+    <text x="56" y="154" font-size="14" fill="#2b3245">twoway scatter price mpg</text>
+    <text x="56" y="176" font-size="14" fill="#8a93a8">```</text>
+    <!-- arrow -->
+    <path d="M530 110 h60" stroke="#7c8bb5" stroke-width="3" fill="none"/>
+    <path d="m584 101 12 9 -12 9 z" fill="#7c8bb5"/>
+    <!-- output window -->
+    <rect x="620" y="28" width="544" height="164" rx="12" fill="url(#card)" stroke="#d7dff5"/>
+    <rect x="620" y="28" width="544" height="34" rx="12" fill="#e8edfb"/>
+    <rect x="620" y="50" width="544" height="12" fill="#e8edfb"/>
+    <text x="642" y="50" font-size="13" fill="#5b6478">rendered document</text>
+    <text x="642" y="86" font-size="14" fill="#7c8bb5">summarize price mpg</text>
+    <text x="642" y="106" font-size="13" fill="#2b3245">*&gt;    Variable |  Obs   Mean ...</text>
+    <text x="642" y="126" font-size="14" fill="#7c8bb5">twoway scatter price mpg</text>
+    <!-- mini chart -->
+    <g transform="translate(642,140)">
+      <rect width="150" height="38" rx="6" fill="#ffffff" stroke="#d7dff5"/>
+      <path d="M12 30 L40 22 L68 25 L96 12 L138 8" stroke="#4f6bd8" stroke-width="2" fill="none"/>
+      <circle cx="40" cy="22" r="2.5" fill="#4f6bd8"/>
+      <circle cx="96" cy="12" r="2.5" fill="#4f6bd8"/>
+      <circle cx="138" cy="8" r="2.5" fill="#4f6bd8"/>
+      <text x="160" y="24" font-size="12" fill="#7c8bb5">figure/…png</text>
+    </g>
+  </g>
+</svg>

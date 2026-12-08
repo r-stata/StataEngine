@@ -1,0 +1,22 @@
+Package: StataEngine
+Type: Package
+Title: A Stata Engine for 'knitr' and 'R Markdown'
+Version: 0.1.0
+Authors@R: person("微信公众号 RStata", email = "rstata_inc@163.com", role = c("aut", "cre"))
+Description: Provides a 'knitr' language engine that runs Stata code chunks
+    in 'R Markdown' documents. Stata runs in batch mode; results are placed
+    immediately after their commands with the '. ' prompt replaced by '*> ',
+    informational messages are filtered, and figures produced by plotting
+    commands are exported and inserted under each command. Chunk options
+    control output filtering and figure export, and a helper enables syntax
+    highlighting for Stata chunks.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Imports:
+    knitr,
+    rmarkdown
+Suggests:
+    testthat (>= 3.0.0)
+VignetteBuilder: knitr
+RoxygenNote: 8.0.0
+SystemRequirements: Stata (stata-mp/stata-se/stata-ic) available on the system
